@@ -1,6 +1,7 @@
 medicamento,dosis,frecuencia_dias,hora_toma,info_adicional
-Memantina,20mg,diariamente,"14:00","Despues de comer"
+Fluoxetina,20mg,diariamente,"10:00",""
+      Donepezilo/Memantina,20mg,diariamente,"14:00","Despues de comer"
 Amlodipino,5mg,diariamente,"16:00",""
-Aspirina,10mg,"L,M,X,J,V","18:00",""
-Atorvastatina,40mg,"L,M,X,J,V","18:00",Media tableta
-Lacosamida,50mg,"diariamente","18:01",Media tableta
+Aspirina,10mg,"L,M,X,J,V","19:00",""
+Atorvastatina,40mg,"L,X,V","19:00",Media tableta
+Lacosamida,50mg,"diariamente","20:00","Despues de la cena"

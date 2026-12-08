@@ -130,7 +130,7 @@ def generar_pdf(csv_path, output_filename, page_orientation):
 if __name__ == '__main__':
     
     # --- Configuración ---
-    PAGE_ORIENTATION = PORTRAIT
+    PAGE_ORIENTATION = LANDSCAPE
     CSV_FILE = "medicamentos_dosis.csv"
 
     OUTPUT_DIR = "output_files"
